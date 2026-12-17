@@ -1,28 +1,20 @@
 # Ramzi Alashmali
 
-Building AI/ML systems with Python, from video retrieval and computer vision to world-model research and streaming data pipelines.
+I build AI systems for multimodal retrieval, document processing, and simulation. My projects show how I connect models to usable applications, and my open-source contributions show how I test and maintain the libraries they depend on.
 
-I’m interested in how models fit into complete systems: preparing data, retrieving useful context, serving predictions, and making results understandable.
+## Featured projects
 
-## Selected projects
+- **CausalForge** turns plain-language scenarios into interactive what-if simulations. The browser workbench shows how changing assumptions affects the model over time. [Repository](https://github.com/RAMZI0TO99/causalforge) · [Interactive demo](https://rzo0to99-causalforge.static.hf.space/) · [Two-minute walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA)
+- **DSpro** searches video by what is shown, spoken, or heard, then uses timestamped results as context for chat. Built with FastAPI, Qdrant, and local or configurable model providers. [Repository](https://github.com/RAMZI0TO99/DSpro) · [Tests and Compose checks](https://github.com/RAMZI0TO99/DSpro/actions/workflows/request-validation.yml)
+- **WPMS** is a computer-vision prototype for tracking people across video frames, logging events, and reviewing them in a Streamlit dashboard. [Repository](https://github.com/RAMZI0TO99/WPMS)
 
-- **[DSpro](https://github.com/RAMZI0TO99/DSpro)** — Local-first video search and chat using multimodal retrieval, FastAPI, and Qdrant.
+## Selected open-source contributions
 
-- **[WPMS](https://github.com/RAMZI0TO99/WPMS)** — Computer-vision monitoring prototype combining detection, tracking, event logging, and a Streamlit dashboard.
+- **Haystack** reads a progress-bar override at runtime, so callers can control progress output across supported components without rebuilding their pipelines. [Merged PR #13093](https://github.com/deepset-ai/haystack/pull/13093)
+- **Agno** orders DuckDB full-text matches from highest to lowest relevance so the best matches appear first. [Merged PR #11362](https://github.com/agno-agi/agno/pull/11362)
+- **FastEmbed** rejects inconsistent safetensors tensor byte sizes when reading model weights. [Merged PR #853](https://github.com/qdrant/fastembed/pull/853)
 
-- **[Beyond Uncertainty](https://github.com/RAMZI0TO99/beyond-uncertainty)** — Ongoing research into data and model-class failures in world models, with PyTorch experiments, diagnostic infrastructure, and reproducibility records.
+## Research and data systems
 
-- **[Real-Time Market Lakehouse](https://github.com/RAMZI0TO99/realtime-market-lakehouse)** — Streaming analytics and experimental anomaly detection with Kafka, Spark, Delta Lake, FastAPI, and a Next.js dashboard.
-
-Each repository explains its architecture, setup, and current limitations.
-
-## Technologies in these projects
-
-- **AI and retrieval:** PyTorch, multimodal retrieval, Qdrant, and local language models
-- **Computer vision:** YOLO, ByteTrack, and OpenCV
-- **Data systems:** Kafka, PySpark, Delta Lake, and SQLite
-- **Applications:** Python, FastAPI, Streamlit, TypeScript, and Next.js
-
-## Current interests
-
-Video retrieval and grounded question answering, practical vision pipelines, and diagnosing uncertainty in learned world models.
+- **Beyond Uncertainty** explores how data and model assumptions contribute to failures in learned world models. [Research repository](https://github.com/RAMZI0TO99/beyond-uncertainty)
+- **Real-Time Market Lakehouse** is an experimental streaming analytics pipeline built with Kafka, Spark, and Delta Lake. [Repository](https://github.com/RAMZI0TO99/realtime-market-lakehouse)
