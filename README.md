@@ -5,7 +5,7 @@ I build AI systems for multimodal retrieval, document processing, and simulation
 ## Featured projects
 
 - **CausalForge** turns plain-language scenarios into interactive what-if simulations. The browser workbench shows how changing assumptions affects the model over time. [Repository](https://github.com/RAMZI0TO99/causalforge) · [Interactive demo](https://rzo0to99-causalforge.static.hf.space/) · [Two-minute walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA)
-- **DSpro** searches video by what is shown, spoken, or heard, then uses timestamped results as context for chat. Built with FastAPI, Qdrant, and local or configurable model providers. [Repository](https://github.com/RAMZI0TO99/DSpro) · [Tests and Compose checks](https://github.com/RAMZI0TO99/DSpro/actions/workflows/request-validation.yml)
+- **Video RAG** searches video by what is shown, spoken, or heard, then uses timestamped results as context for chat. Built with FastAPI, Qdrant, and local or configurable model providers. [Repository](https://github.com/RAMZI0TO99/video-rag) · [Tests and Compose checks](https://github.com/RAMZI0TO99/video-rag/actions/workflows/request-validation.yml)
 - **WPMS** is a computer-vision prototype for tracking people across video frames, logging events, and reviewing them in a Streamlit dashboard. [Repository](https://github.com/RAMZI0TO99/WPMS)
 
 ## Selected open-source contributions
