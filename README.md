@@ -8,17 +8,19 @@ I build AI systems that turn difficult data and model behavior into usable produ
 
 A neuro-symbolic simulation workbench that turns plain-language scenarios into verified ODEs, causal graphs, Monte Carlo outcomes, and interactive what-if analysis.
 
-[Live demo](https://rzo0to99-causalforge.static.hf.space/) · [Walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA)
+[Live demo](https://rzo0to99-causalforge.static.hf.space/) · [Walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA) · [v1.1.0 release](https://github.com/RAMZI0TO99/causalforge/releases/tag/v1.1.0)
 
 ### [Video RAG](https://github.com/RAMZI0TO99/video-rag)
 
 Local-first video search and chat across visual, spoken, and audio signals. The system uses timestamped retrieval with FastAPI, Qdrant, and configurable local model providers.
 
-[Validation workflow](https://github.com/RAMZI0TO99/video-rag/actions/workflows/request-validation.yml)
+[Validation workflow](https://github.com/RAMZI0TO99/video-rag/actions/workflows/request-validation.yml) · [v0.2.0 release](https://github.com/RAMZI0TO99/video-rag/releases/tag/v0.2.0)
 
 ### [WPMS](https://github.com/RAMZI0TO99/WPMS)
 
 A computer-vision tracking system that connects people detection, cross-frame identity tracking, event logging, and a Streamlit review dashboard.
+
+[Synthetic trace demo](https://github.com/RAMZI0TO99/WPMS/blob/main/docs/PORTFOLIO_EVIDENCE.md) · [v0.2.0 release](https://github.com/RAMZI0TO99/WPMS/releases/tag/v0.2.0)
 
 ## Open-source work
 
