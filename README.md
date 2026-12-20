@@ -1,20 +1,43 @@
 # Ramzi Alashmali
 
-I build AI systems for multimodal retrieval, document processing, and simulation. My projects show how I connect models to usable applications, and my open-source contributions show how I test and maintain the libraries they depend on.
+I build AI systems that turn difficult data and model behavior into usable products. My work spans multimodal retrieval, document intelligence, computer vision, simulation, and streaming data systems.
 
-## Featured projects
+## Selected work
 
-- **CausalForge** turns plain-language scenarios into interactive what-if simulations. The browser workbench shows how changing assumptions affects the model over time. [Repository](https://github.com/RAMZI0TO99/causalforge) · [Interactive demo](https://rzo0to99-causalforge.static.hf.space/) · [Two-minute walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA)
-- **Video RAG** searches video by what is shown, spoken, or heard, then uses timestamped results as context for chat. Built with FastAPI, Qdrant, and local or configurable model providers. [Repository](https://github.com/RAMZI0TO99/video-rag) · [Tests and Compose checks](https://github.com/RAMZI0TO99/video-rag/actions/workflows/request-validation.yml)
-- **WPMS** is a computer-vision prototype for tracking people across video frames, logging events, and reviewing them in a Streamlit dashboard. [Repository](https://github.com/RAMZI0TO99/WPMS)
+### [CausalForge](https://github.com/RAMZI0TO99/causalforge)
 
-## Selected open-source contributions
+A neuro-symbolic simulation workbench that turns plain-language scenarios into verified ODEs, causal graphs, Monte Carlo outcomes, and interactive what-if analysis.
 
-- **Haystack** reads a progress-bar override at runtime, so callers can control progress output across supported components without rebuilding their pipelines. [Merged PR #13093](https://github.com/deepset-ai/haystack/pull/13093)
-- **Agno** orders DuckDB full-text matches from highest to lowest relevance so the best matches appear first. [Merged PR #11362](https://github.com/agno-agi/agno/pull/11362)
-- **FastEmbed** rejects inconsistent safetensors tensor byte sizes when reading model weights. [Merged PR #853](https://github.com/qdrant/fastembed/pull/853)
+[Live demo](https://rzo0to99-causalforge.static.hf.space/) · [Walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA)
+
+### [Video RAG](https://github.com/RAMZI0TO99/video-rag)
+
+Local-first video search and chat across visual, spoken, and audio signals. The system uses timestamped retrieval with FastAPI, Qdrant, and configurable local model providers.
+
+[Validation workflow](https://github.com/RAMZI0TO99/video-rag/actions/workflows/request-validation.yml)
+
+### [WPMS](https://github.com/RAMZI0TO99/WPMS)
+
+A computer-vision tracking system that connects people detection, cross-frame identity tracking, event logging, and a Streamlit review dashboard.
+
+## Open-source work
+
+I contribute through focused bug reports, regression tests, and small compatibility fixes across AI infrastructure projects.
+
+- [Haystack #13093](https://github.com/deepset-ai/haystack/pull/13093) added runtime progress-bar control across supported pipelines.
+- [Agno #11362](https://github.com/agno-agi/agno/pull/11362) corrected DuckDB full-text result ordering by relevance.
+- [FastEmbed #853](https://github.com/qdrant/fastembed/pull/853) added validation for inconsistent safetensors tensor sizes.
 
 ## Research and data systems
 
-- **Beyond Uncertainty** explores how data and model assumptions contribute to failures in learned world models. [Research repository](https://github.com/RAMZI0TO99/beyond-uncertainty)
-- **Real-Time Market Lakehouse** is an experimental streaming analytics pipeline built with Kafka, Spark, and Delta Lake. [Repository](https://github.com/RAMZI0TO99/realtime-market-lakehouse)
+- [Beyond Uncertainty](https://github.com/RAMZI0TO99/beyond-uncertainty) studies how data and model assumptions contribute to failures in learned world models.
+- [Real-Time Market Lakehouse](https://github.com/RAMZI0TO99/realtime-market-lakehouse) explores Kafka, Spark, Delta Lake, and anomaly detection in a streaming pipeline.
+- [AuditMind](https://github.com/RAMZI0TO99/AuditMind) explores contract review with document processing, retrieval, and policy checks.
+
+## Core stack
+
+`Python` · `PyTorch` · `FastAPI` · `Qdrant` · `TypeScript` · `Streamlit` · `Kafka` · `Spark` · `Delta Lake` · `Docker`
+
+## Current focus
+
+Building reliable AI systems with reproducible tests, clear failure modes, and interfaces that make model behavior inspectable.
