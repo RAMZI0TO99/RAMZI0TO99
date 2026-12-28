@@ -1,18 +1,18 @@
-![Ramzi Alashmali. An orange light path connects an optical prism, film frames, and a tracking grid.](assets/portfolio-cover.jpg)
+# Ramzi Alashmali
 
-**I build ML tools with results you can inspect.** See the equations behind a simulation, jump to the moment behind a video search result, or reproduce an evaluation failure.
+I build simulation and video search tools. I like being able to show the exact input, frame, or event behind a result.
 
-### Projects
+![Three project outputs. CausalForge plots a coffee shop's cash at two cup prices. Video RAG's calibration frame reads TARGET PRESSURE 42 PSI. The WPMS trace shows entry at 2 seconds and exit at 10 seconds.](assets/work-samples.png)
 
-- **[CausalForge](https://github.com/RAMZI0TO99/causalforge)** turns written scenarios into simulations with inspectable equations. **[Try it live](https://rzo0to99-causalforge.static.hf.space/)** · [Walkthrough](https://www.youtube.com/watch?v=Yfs_stjMHrA) · [Release](https://github.com/RAMZI0TO99/causalforge/releases/latest)
-- **[Video RAG](https://github.com/RAMZI0TO99/video-rag)** finds moments by what is shown, spoken, or heard in a video. **[See the calibration clip](https://github.com/RAMZI0TO99/video-rag/blob/main/docs/PORTFOLIO_EVIDENCE.md#calibration-clip)** · [Validation](https://github.com/RAMZI0TO99/video-rag/actions/workflows/request-validation.yml) · [Release](https://github.com/RAMZI0TO99/video-rag/releases/latest)
-- **[Workplace Tracking (WPMS)](https://github.com/RAMZI0TO99/WPMS)** turns camera observations into presence sessions you can review. **[Run the camera-free trace](https://github.com/RAMZI0TO99/WPMS#synthetic-trace-demo)** · [Release](https://github.com/RAMZI0TO99/WPMS/releases/latest)
+- **[CausalForge](https://github.com/RAMZI0TO99/causalforge)** — In the coffee-shop preset, raising the price from \$5.75 to \$6.50 puts cash ahead early. By week 26, the higher-price run ends with about \$9,000 in reserve versus \$25,300 at the original price. [Open the comparison](https://rzo0to99-causalforge.static.hf.space/#s=eyJpZCI6ImNvZmZlZS1zaG9wLXByaWNpbmciLCJsZXZlcnMiOnsiY3VwX3ByaWNlIjo2LjV9LCJwYXRjaGVzIjpbXX0)
+- **[Video RAG](https://github.com/RAMZI0TO99/video-rag)** — Look for `TARGET PRESSURE 42 PSI` in the calibration clip. The card appears at `00:06`. [Try the timestamp check](https://github.com/RAMZI0TO99/video-rag/blob/main/docs/PORTFOLIO_EVIDENCE.md#calibration-clip)
+- **[Workplace Tracking (WPMS)](https://github.com/RAMZI0TO99/WPMS)** — The camera-free example logs `ENTRY` at +2 s and `EXIT` at +10 s for track 7. [Run the trace](https://github.com/RAMZI0TO99/WPMS#synthetic-trace-demo)
 
-### Selected open-source fixes
+### Merged upstream
 
-- **[Accelerate #4683](https://github.com/huggingface/accelerate/pull/4683)** corrected the last-batch remainder calculation for sized samplers.
-- **[Transformers #52423](https://github.com/huggingface/transformers/pull/52423)** enabled native `scatter_reduce` with `sum` on OpenVINO 2026.5 and later.
-- **[mcp-go #1624](https://github.com/mark3labs/mcp-go/pull/1624)** isolated OpenTelemetry tests from the host sampler.
+- [Accelerate #4683](https://github.com/huggingface/accelerate/pull/4683) corrected the last-batch calculation for sized samplers.
+- [Transformers #52423](https://github.com/huggingface/transformers/pull/52423) enabled native `scatter_reduce` with `sum` on OpenVINO 2026.5 and later.
+- [mcp-go #1624](https://github.com/mark3labs/mcp-go/pull/1624) isolated OpenTelemetry tests from the host sampler.
 
 <details>
 <summary>More contributions and engineering notes</summary>
