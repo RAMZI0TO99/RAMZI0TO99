@@ -1,4 +1,4 @@
-<p><img src="assets/ramzi-wordmark.png" width="600" alt="Ramzi Alashmali. An illustrated open window with a path that branches."></p>
+# Ramzi Alashmali
 
 I’m Ramzi, an applied ML engineer. I like starting with a question I’m curious about and building a tool around it. I share demos so you can see the choices I made and try the result yourself.
 
