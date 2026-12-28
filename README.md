@@ -1,18 +1,22 @@
-# Ramzi Alashmali
+<p><img src="assets/ramzi-wordmark.png" width="600" alt="Ramzi Alashmali. An illustrated open window with a path that branches."></p>
 
-I build simulation and video search tools. I like being able to show the exact input, frame, or event behind a result.
+I’m Ramzi, an applied ML engineer. I like starting with a question I’m curious about and building a tool around it. I share demos so you can see the choices I made and try the result yourself.
 
-![Three project outputs. CausalForge plots a coffee shop's cash at two cup prices. Video RAG's calibration frame reads TARGET PRESSURE 42 PSI. The WPMS trace shows entry at 2 seconds and exit at 10 seconds.](assets/work-samples.png)
+### Selected work
 
-- **[CausalForge](https://github.com/RAMZI0TO99/causalforge)** — In the coffee-shop preset, raising the price from \$5.75 to \$6.50 puts cash ahead early. By week 26, the higher-price run ends with about \$9,000 in reserve versus \$25,300 at the original price. [Open the comparison](https://rzo0to99-causalforge.static.hf.space/#s=eyJpZCI6ImNvZmZlZS1zaG9wLXByaWNpbmciLCJsZXZlcnMiOnsiY3VwX3ByaWNlIjo2LjV9LCJwYXRjaGVzIjpbXX0)
-- **[Video RAG](https://github.com/RAMZI0TO99/video-rag)** — Look for `TARGET PRESSURE 42 PSI` in the calibration clip. The card appears at `00:06`. [Try the timestamp check](https://github.com/RAMZI0TO99/video-rag/blob/main/docs/PORTFOLIO_EVIDENCE.md#calibration-clip)
-- **[Workplace Tracking (WPMS)](https://github.com/RAMZI0TO99/WPMS)** — The camera-free example logs `ENTRY` at +2 s and `EXIT` at +10 s for track 7. [Run the trace](https://github.com/RAMZI0TO99/WPMS#synthetic-trace-demo)
+<p>
+  <a href="https://github.com/RAMZI0TO99/causalforge"><img src="assets/causalforge-card.png" width="264" alt="CausalForge · What-if simulation"></a>
+  <a href="https://github.com/RAMZI0TO99/video-rag"><img src="assets/video-rag-card.png" width="264" alt="Video RAG · Search inside video"></a>
+  <a href="https://github.com/RAMZI0TO99/WPMS"><img src="assets/workplace-tracking-card.png" width="264" alt="Workplace Tracking · Presence from video"></a>
+</p>
 
-### Merged upstream
+- **CausalForge** keeps the equations and feedback loops visible while you try different inputs. I built the simulator so you can follow an outcome back to the model that produced it. [Try the coffee-shop scenario](https://rzo0to99-causalforge.static.hf.space/#s=eyJpZCI6ImNvZmZlZS1zaG9wLXByaWNpbmciLCJsZXZlcnMiOnsiY3VwX3ByaWNlIjo2LjV9LCJwYXRjaGVzIjpbXX0)
+- **Video RAG** combines search across frames, speech, and sound. [Seham Al-Damari](https://github.com/sihamaness22-design) and I built it so a search result can take you back to the moment in the video. [Try the timestamp example](https://github.com/RAMZI0TO99/video-rag/blob/main/docs/PORTFOLIO_EVIDENCE.md#calibration-clip)
+- **Workplace Tracking** puts a small state machine between the camera tracker and a review dashboard. I built it to show when repeated sightings become a presence session. [Run the camera-free demo](https://github.com/RAMZI0TO99/WPMS#synthetic-trace-demo)
 
-- [Accelerate #4683](https://github.com/huggingface/accelerate/pull/4683) corrected the last-batch calculation for sized samplers.
-- [Transformers #52423](https://github.com/huggingface/transformers/pull/52423) enabled native `scatter_reduce` with `sum` on OpenVINO 2026.5 and later.
-- [mcp-go #1624](https://github.com/mark3labs/mcp-go/pull/1624) isolated OpenTelemetry tests from the host sampler.
+### Open source
+
+My merged work includes [a last-batch fix in Accelerate](https://github.com/huggingface/accelerate/pull/4683), [native OpenVINO reduction support in Transformers](https://github.com/huggingface/transformers/pull/52423), and [an OpenTelemetry test fix in mcp-go](https://github.com/mark3labs/mcp-go/pull/1624).
 
 <details>
 <summary>More contributions and engineering notes</summary>
